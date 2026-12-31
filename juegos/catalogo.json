@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "games": [
+    {
+      "id": "sudoku",
+      "bundleId": "com.cesarheredero.sudoku",
+      "color": "#3D63DD",
+      "icon": "https://cesarheredero.github.io/juegos/iconos/sudoku.png",
+      "name": {
+        "es": "Sudoku Diario",
+        "en": "Daily Sudoku",
+        "de": "Sudoku Täglich",
+        "fr": "Sudoku du Jour",
+        "zh": "每日数独"
+      },
+      "tagline": {
+        "es": "Un sudoku nuevo cada día, con 4 dificultades.",
+        "en": "A new sudoku every day, with 4 difficulty levels.",
+        "de": "Jeden Tag ein neues Sudoku, in 4 Schwierigkeitsstufen.",
+        "fr": "Un nouveau sudoku chaque jour, avec 4 niveaux de difficulté.",
+        "zh": "每天一道新数独，4 种难度。"
+      },
+      "stores": {
+        "ios": {
+          "appId": "6842869826"
+        },
+        "android": null
+      }
+    }
+  ]
+}
